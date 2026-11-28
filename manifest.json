@@ -1,0 +1,23 @@
+{
+  "name": "Digital Paper",
+  "short_name": "Digital Paper",
+  "description": "A digital notebook and workspace.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#edf7fa",
+  "theme_color": "#2b7a9b",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
